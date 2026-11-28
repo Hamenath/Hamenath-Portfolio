@@ -2,6 +2,8 @@
 
 import React, { useCallback, useLayoutEffect, useRef, useState } from 'react';
 import { gsap } from 'gsap';
+import { FaGithub, FaLinkedin, FaInstagram } from 'react-icons/fa';
+import { FaXTwitter } from 'react-icons/fa6';
 import './StaggeredMenu.css';
 
 interface MenuItem {
@@ -302,7 +304,7 @@ export const StaggeredMenu = ({
       </div>
 
       <header className="staggered-menu-header" aria-label="Main navigation header">
-        <a href="#top" className="text-base font-bold tracking-tight text-[#171412] font-heading">
+        <a href="#top" className="text-base font-bold tracking-tight text-foreground font-heading">
           {brandName}
         </a>
         <button
@@ -350,13 +352,28 @@ export const StaggeredMenu = ({
             <div className="sm-socials" aria-label="Social links">
               <h3 className="sm-socials-title">Socials</h3>
               <ul className="sm-socials-list" role="list">
-                {socialItems.map((s, i) => (
-                  <li key={s.label + i} className="sm-socials-item">
-                    <a href={s.link} target="_blank" rel="noopener noreferrer" className="sm-socials-link">
-                      {s.label}
-                    </a>
-                  </li>
-                ))}
+                {socialItems.map((s, i) => {
+                  const iconMap: Record<string, { icon: React.ReactNode; bg: string }> = {
+                    GitHub: { icon: <FaGithub size={14} aria-hidden="true" />, bg: 'bg-[#181717] text-white' },
+                    LinkedIn: { icon: <FaLinkedin size={14} aria-hidden="true" />, bg: 'bg-[#0A66C2] text-white' },
+                    'X (Twitter)': { icon: <FaXTwitter size={14} aria-hidden="true" />, bg: 'bg-[#000000] text-white' },
+                    Instagram: { icon: <FaInstagram size={14} aria-hidden="true" />, bg: 'bg-[#E4405F] text-white' },
+                  };
+                  const style = iconMap[s.label] || { icon: null, bg: 'bg-[#1B2A3A] text-white' };
+                  return (
+                    <li key={s.label + i} className="sm-socials-item">
+                      <a
+                        href={s.link}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className={`inline-flex items-center gap-2 px-3.5 py-2 rounded-full text-xs font-semibold ${style.bg} hover:opacity-90 transition-opacity`}
+                      >
+                        {style.icon}
+                        {s.label}
+                      </a>
+                    </li>
+                  );
+                })}
               </ul>
             </div>
           )}

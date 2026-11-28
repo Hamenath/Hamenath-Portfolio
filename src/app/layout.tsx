@@ -106,7 +106,7 @@ export default function RootLayout({
 
   return (
     <html lang="en" className={`${inter.variable} ${playfair.variable} ${jetbrainsMono.variable}`} suppressHydrationWarning>
-      <body className="font-sans antialiased bg-[#f6f4f0] text-[#171412]">
+      <body className="font-sans antialiased bg-background text-foreground">
         <div className="noise-overlay" />
         <script
           type="application/ld+json"

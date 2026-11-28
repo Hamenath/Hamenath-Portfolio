@@ -6,6 +6,8 @@ import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { useGSAP } from '@gsap/react';
 import { FiArrowUpRight, FiDownload, FiGithub, FiMail } from 'react-icons/fi';
+import { FaWhatsapp, FaGithub, FaLinkedin, FaInstagram } from 'react-icons/fa';
+import { FaXTwitter } from 'react-icons/fa6';
 import ScrollReveal from '@/components/ui/ScrollReveal';
 import { portfolioData } from '@/data/portfolio';
 
@@ -105,23 +107,23 @@ export default function Home() {
       </div>
 
       {/* Hero (Light white + orange theme) */}
-      <section id="top" className="bg-[#f6f4f0] text-[#171412] min-h-screen flex items-center justify-center py-20">
+      <section id="top" className="bg-background text-foreground min-h-screen flex items-center justify-center py-20">
         <div className="max-w-280 mx-auto px-6 grid grid-cols-1 md:grid-cols-12 gap-10 md:gap-12 items-center">
           {/* Left: Name, role, tagline, CTAs */}
           <div className="md:col-span-7 flex flex-col items-start gap-5">
-            <span className="lead-fade inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-mono bg-[#efe9df] border border-[#171412]/15 text-[#171412]">
-              <span className="w-2 h-2 rounded-full bg-[#ff4829]" />
+            <span className="lead-fade inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-mono bg-surface border border-foreground text-foreground">
+              <span className="w-2 h-2 rounded-full bg-[#FFD35C]" />
               Available · MERN Stack Developer
             </span>
 
-            <h1 className="text-4xl sm:text-5xl md:text-6xl font-normal font-heading leading-[1.08] tracking-tight">
+            <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold font-heading leading-[1.08] tracking-tight">
               <span className="block overflow-hidden">
-                <span className="headline-line block text-[#ff4829]">Hamenath B</span>
+                <span className="headline-line block gradient-text">Hamenath B</span>
               </span>
             </h1>
 
-            <p className="lead-fade text-xs font-mono uppercase tracking-[0.2em] text-[#77716e]">
-              MERN Stack Developer <span className="text-[#ff4829]">/</span> AI Builder
+            <p className="lead-fade text-xs font-mono uppercase tracking-[0.2em] text-muted">
+              MERN Stack Developer <span className="gradient-text">/</span> AI Builder
             </p>
 
             <p className="lead-fade text-base sm:text-lg text-[#4a4542] leading-relaxed max-w-xl">
@@ -131,14 +133,14 @@ export default function Home() {
             <div className="lead-fade flex flex-wrap items-center gap-4 pt-2">
               <a
                 href="#contact"
-                className="px-6 py-3 rounded-full text-sm font-semibold text-white bg-[#ff4829] hover:bg-[#e03a1e] transition-colors"
+                className="px-6 py-3 rounded-full text-sm font-semibold text-white bg-foreground hover:opacity-90 transition-colors"
               >
                 Get in Touch
               </a>
               <a
                 href={person.resumeUrl}
                 download={person.resumeFileName}
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-full text-sm font-semibold text-[#171412] bg-transparent border border-[#171412]/30 hover:border-[#171412] transition-colors"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-full text-sm font-semibold text-foreground bg-transparent border border-foreground hover:border-foreground transition-colors"
               >
                 <FiDownload size={15} aria-hidden="true" />
                 Download Resume
@@ -148,7 +150,7 @@ export default function Home() {
 
           {/* Right: Boxed Portrait */}
           <div className="md:col-span-5 flex justify-center md:justify-end">
-            <div className="lead-fade relative w-full max-w-sm aspect-[4/5] rounded-2xl overflow-hidden bg-white border border-[#171412]/10 shadow-sm">
+            <div className="lead-fade relative w-full max-w-sm aspect-4/5 rounded-2xl overflow-hidden bg-white border border-2 border-foreground shadow-[6px_6px_0px_#5CD6A0] shadow-sm">
               <Image
                 src="/images/profile.jpeg"
                 alt="Hamenath B"
@@ -169,7 +171,7 @@ export default function Home() {
             {about.eyebrow}
           </span>
 
-          <h1 className="mt-5 text-4xl sm:text-5xl md:text-[60px] font-normal font-heading leading-[1.08] tracking-tight text-foreground">
+          <h1 className="mt-5 text-4xl sm:text-5xl md:text-[60px] font-bold font-heading leading-[1.08] tracking-tight text-foreground">
             {about.headlineLines.map((line) => (
               <span key={line} className="block overflow-hidden">
                 <span className="headline-line block">{line}</span>
@@ -206,12 +208,12 @@ export default function Home() {
           </div>
 
           {/* Stats row with hairline top & vertical dividers */}
-          <div className="stats-row mt-16 pt-8 border-t border-[#171412]/12 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5">
+          <div className="stats-row mt-16 pt-8 border-t border-foreground/20 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5">
             {about.stats.map((stat, idx) => (
               <div
                 key={stat.label}
                 className={`stat-col py-4 md:py-0 ${
-                  idx > 0 ? 'md:border-l md:border-[#171412]/12 md:pl-6' : ''
+                  idx > 0 ? 'md:border-l md:border-foreground/20 md:pl-6' : ''
                 }`}
               >
                 <div
@@ -228,7 +230,7 @@ export default function Home() {
         </section>
 
         {/* 02 / EXPERIENCE */}
-        <section id="experience" className="section-frame scroll-section py-24 md:py-30 border-t border-[#171412]/12">
+        <section id="experience" className="section-frame scroll-section py-24 md:py-30 border-t border-foreground/20">
           <span className="text-xs font-mono uppercase tracking-[0.2em] text-muted">
             {experience.eyebrow}
           </span>
@@ -239,12 +241,12 @@ export default function Home() {
             stagger={0.04}
             duration={0.6}
             containerClassName="mt-4"
-            textClassName="text-3xl sm:text-4xl font-normal font-heading text-foreground"
+            textClassName="text-3xl sm:text-4xl font-bold font-heading gradient-text"
           >
             {experience.title}
           </ScrollReveal>
 
-          <div className="mt-12 relative border-l border-[#171412]/12 pl-6 ml-2 flex flex-col gap-10">
+          <div className="mt-12 relative border-l border-foreground/20 pl-6 ml-2 flex flex-col gap-10">
             {experience.items.map((item) => (
               <div key={`${item.org}-${item.period}`} className="relative">
                 <span
@@ -271,7 +273,7 @@ export default function Home() {
         </section>
 
         {/* 03 / SKILLS */}
-        <section id="skills" className="section-frame scroll-section py-24 md:py-30 border-t border-[#171412]/12">
+        <section id="skills" className="section-frame scroll-section py-24 md:py-30 border-t border-foreground/20">
           <span className="text-xs font-mono uppercase tracking-[0.2em] text-muted">
             {skills.eyebrow}
           </span>
@@ -282,7 +284,7 @@ export default function Home() {
             stagger={0.04}
             duration={0.6}
             containerClassName="mt-4"
-            textClassName="text-3xl sm:text-4xl font-normal font-heading text-foreground"
+            textClassName="text-3xl sm:text-4xl font-bold font-heading gradient-text"
           >
             {skills.title}
           </ScrollReveal>
@@ -291,9 +293,9 @@ export default function Home() {
             {skills.columns.map((col) => (
               <div
                 key={col.title}
-                className="p-6 rounded-2xl bg-surface border border-[#171412]/12 flex flex-col gap-4"
+                className="p-6 rounded-2xl bg-surface border border-foreground/20 flex flex-col gap-4"
               >
-                <h3 className="text-base font-normal font-heading text-foreground border-b border-[#171412]/12 pb-2">
+                <h3 className="text-base font-normal font-heading text-foreground border-b border-foreground/20 pb-2">
                   {col.title}
                 </h3>
                 <ul className="flex flex-col gap-2 text-sm text-muted">
@@ -307,7 +309,7 @@ export default function Home() {
         </section>
 
         {/* 04 / PROJECTS */}
-        <section id="projects" className="section-frame scroll-section py-24 md:py-30 border-t border-[#171412]/12">
+        <section id="projects" className="section-frame scroll-section py-24 md:py-30 border-t border-foreground/20">
           <span className="text-xs font-mono uppercase tracking-[0.2em] text-muted">
             {projects.eyebrow}
           </span>
@@ -318,7 +320,7 @@ export default function Home() {
             stagger={0.04}
             duration={0.6}
             containerClassName="mt-4"
-            textClassName="text-3xl sm:text-4xl font-normal font-heading text-foreground"
+            textClassName="text-3xl sm:text-4xl font-bold font-heading gradient-text"
           >
             {projects.title}
           </ScrollReveal>
@@ -327,7 +329,7 @@ export default function Home() {
             {projects.items.map((project) => (
               <article
                 key={project.title}
-                className="p-6 rounded-2xl bg-surface border border-[#171412]/12 flex flex-col justify-between gap-5 transition-all duration-300 hover:-translate-y-1.5 hover:border-[#ff4829]/50 hover:shadow-[0_12px_36px_-12px_rgba(255,72,41,0.18)]"
+                className="p-6 rounded-2xl bg-surface border border-foreground/20 flex flex-col justify-between gap-5 transition-all duration-300 hover:-translate-y-1.5 hover:-translate-y-1.5 shadow-[6px_6px_0px_#5CD6A0]"
               >
                 <div>
                   <div className="flex items-center justify-between gap-2">
@@ -355,7 +357,7 @@ export default function Home() {
                       </a>
                     </div>
                   </div>
-                  <p className="text-xs font-mono text-[#ff4829] mt-1">{project.stack}</p>
+                  <p className="text-xs font-mono gradient-text mt-1">{project.stack}</p>
                   <p className="text-sm text-muted mt-3 leading-relaxed">{project.description}</p>
                 </div>
 
@@ -363,7 +365,7 @@ export default function Home() {
                   {project.chips.map((chip) => (
                     <span
                       key={chip}
-                      className="px-2.5 py-1 text-xs font-mono rounded-full bg-background border border-[#171412]/12 text-muted"
+                      className="px-2.5 py-1 text-xs font-mono rounded-full bg-background border border-foreground/20 text-muted"
                     >
                       {chip}
                     </span>
@@ -375,7 +377,7 @@ export default function Home() {
         </section>
 
         {/* 05 / CONTACT */}
-        <section id="contact" className="section-frame scroll-section py-24 md:py-30 border-t border-[#171412]/12">
+        <section id="contact" className="scroll-section pt-16 pb-10 border-t border-foreground/20">
           <span className="text-xs font-mono uppercase tracking-[0.2em] text-muted">
             {contact.eyebrow}
           </span>
@@ -386,7 +388,7 @@ export default function Home() {
             stagger={0.04}
             duration={0.6}
             containerClassName="mt-4"
-            textClassName="text-3xl sm:text-4xl font-normal font-heading text-foreground"
+            textClassName="text-3xl sm:text-4xl font-bold font-heading gradient-text"
           >
             {contact.title}
           </ScrollReveal>
@@ -395,38 +397,49 @@ export default function Home() {
           <div className="flex flex-wrap items-center gap-4 mt-8">
             <a
               href={`mailto:${person.email}`}
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-full text-sm font-semibold text-white gradient-accent hover:opacity-90 transition-opacity"
+              className="inline-flex items-center gap-2 px-6 py-3 rounded-full text-sm font-semibold text-white bg-foreground hover:opacity-90 transition-opacity"
             >
               <FiMail size={16} aria-hidden="true" />
               {person.email}
             </a>
             <a
-              href={person.resumeUrl}
-              download={person.resumeFileName}
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-full text-sm font-semibold text-foreground bg-surface border border-[#171412]/12 hover:border-muted transition-colors"
+              href="https://wa.me/918778707086"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 px-6 py-3 rounded-full text-sm font-semibold text-white bg-[#25D366] hover:bg-[#1ebe5d] transition-colors"
             >
-              <FiDownload size={16} aria-hidden="true" />
-              Download Resume
+              <FaWhatsapp size={17} aria-hidden="true" />
+              Chat on WhatsApp
             </a>
           </div>
 
-          <div className="flex flex-wrap gap-5 mt-8 text-sm text-muted">
-            {contact.socials.map((s) => (
-              <a
-                key={s.label}
-                href={s.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="hover:text-foreground transition-colors"
-              >
-                {s.label}
-              </a>
-            ))}
+          <div className="flex flex-wrap gap-3 mt-6">
+            {contact.socials.map((s) => {
+              const iconMap: Record<string, { icon: React.ReactNode; bg: string }> = {
+                GitHub: { icon: <FaGithub size={15} aria-hidden="true" />, bg: 'bg-[#181717] text-white' },
+                LinkedIn: { icon: <FaLinkedin size={15} aria-hidden="true" />, bg: 'bg-[#0A66C2] text-white' },
+                'X (Twitter)': { icon: <FaXTwitter size={15} aria-hidden="true" />, bg: 'bg-[#000000] text-white' },
+                Instagram: { icon: <FaInstagram size={15} aria-hidden="true" />, bg: 'bg-[#E4405F] text-white' },
+              };
+              const style = iconMap[s.label] || { icon: null, bg: 'bg-foreground text-white' };
+              return (
+                <a
+                  key={s.label}
+                  href={s.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={`inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs font-semibold ${style.bg} hover:opacity-90 transition-opacity`}
+                >
+                  {style.icon}
+                  {s.label}
+                </a>
+              );
+            })}
           </div>
         </section>
       </main>
 
-      <footer className="border-t border-[#171412]/12 py-8 text-center text-xs font-mono text-muted">
+      <footer className="border-t border-foreground/20 py-4 text-center text-xs font-mono text-muted">
         © {new Date().getFullYear()} {person.name} · Built with Next.js & GSAP
       </footer>
     </div>

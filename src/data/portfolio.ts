@@ -16,10 +16,8 @@ export const portfolioData = {
   about: {
     eyebrow: '01 / ABOUT',
     headlineLines: [
-      'Building products',
-      'with simple design',
-      'and reliable',
-      'engineering.',
+      'Building products with simple design',
+      'and reliable engineering.',
     ],
     lead: 'I specialize in building scalable web applications using MongoDB, Express, React, Node.js, and Next.js, with AI integrations where they add real value.',
     body: 'I enjoy transforming ideas into production-ready digital products with clean architecture, smooth user experiences, and maintainable code.',
@@ -42,14 +40,6 @@ export const portfolioData = {
         description:
           'Building modern SaaS architectures with Next.js, React, Node.js, and PostgreSQL. Improved frontend performance by 35% through code splitting and asset optimization.',
         current: true,
-      },
-      {
-        period: 'Feb 2024 – Present',
-        role: 'Founder & Lead Developer',
-        org: 'Studio GENZ',
-        description:
-          'Delivering custom client websites, full-stack MERN apps, and AI automations using React, Express, MongoDB, Firebase, and OpenAI/Gemini APIs.',
-        current: false,
       },
       {
         period: 'Jul 2024 – Oct 2024',
