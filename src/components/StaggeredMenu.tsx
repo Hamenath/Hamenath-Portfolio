@@ -302,7 +302,7 @@ export const StaggeredMenu = ({
       </div>
 
       <header className="staggered-menu-header" aria-label="Main navigation header">
-        <a href="#top" className="text-base font-bold tracking-tight text-[#f2f2ee] font-heading">
+        <a href="#top" className="text-base font-bold tracking-tight text-[#171412] font-heading">
           {brandName}
         </a>
         <button

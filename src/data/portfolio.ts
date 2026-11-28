@@ -1,10 +1,7 @@
 export const portfolioData = {
   person: {
-    name: 'Hamenath B',
+    name: 'Hamenath B.',
     role: 'MERN Stack Developer',
-    tagline:
-      'Building fast, accessible full-stack web applications with MongoDB, Express, React, and Node.js — paired with clean UI and practical AI integrations.',
-    badge: 'Open to MERN Stack roles · SIH 2025 National Winner',
     email: 'hamenathmurali@gmail.com',
     resumeUrl: '/Hamenath-Resume.pdf',
     resumeFileName: 'Hamenath-Resume.pdf',
@@ -17,29 +14,34 @@ export const portfolioData = {
     { label: 'Contact', href: '#contact' },
   ],
   about: {
-    eyebrow: '01 / About',
-    title: 'Engineering simple, reliable products from database to UI.',
-    paragraphs: [
-      'I specialize in full-stack JavaScript and TypeScript development using MongoDB, Express.js, React, Next.js, and Node.js.',
-      'From winning Smart India Hackathon 2025 at the national level to shipping SaaS and marketplace platforms, I focus on clean architecture, responsive design, and maintainable code.',
+    eyebrow: '01 / ABOUT',
+    headlineLines: [
+      'Building products',
+      'with simple design',
+      'and reliable',
+      'engineering.',
     ],
+    lead: 'I specialize in building scalable web applications using MongoDB, Express, React, Node.js, and Next.js, with AI integrations where they add real value.',
+    body: 'I enjoy transforming ideas into production-ready digital products with clean architecture, smooth user experiences, and maintainable code.',
     stats: [
-      { value: '2+', label: 'Years Experience' },
-      { value: '10+', label: 'Projects Shipped' },
-      { value: '3', label: 'Companies & Teams' },
-      { value: '1', label: 'National Hackathon Win' },
+      { value: 2, suffix: '+', label: 'Years experience' },
+      { value: 10, suffix: '+', label: 'Projects built' },
+      { value: 5, suffix: '+', label: 'Technologies' },
+      { value: 3, suffix: '', label: 'Companies worked' },
+      { value: 1, suffix: '', label: 'National award' },
     ],
   },
   experience: {
-    eyebrow: '02 / Experience & Journey',
-    title: 'Where I have built and shipped',
+    eyebrow: '02 / EXPERIENCE',
+    title: 'Where I have worked',
     items: [
       {
         period: 'Nov 2024 – Present',
         role: 'Full Stack Developer',
         org: 'VEXA TECH',
         description:
-          'Building modern SaaS architectures with Next.js, React, Node.js, and PostgreSQL. Improved frontend performance by 35% via code splitting and asset optimization.',
+          'Building modern SaaS architectures with Next.js, React, Node.js, and PostgreSQL. Improved frontend performance by 35% through code splitting and asset optimization.',
+        current: true,
       },
       {
         period: 'Feb 2024 – Present',
@@ -47,13 +49,7 @@ export const portfolioData = {
         org: 'Studio GENZ',
         description:
           'Delivering custom client websites, full-stack MERN apps, and AI automations using React, Express, MongoDB, Firebase, and OpenAI/Gemini APIs.',
-      },
-      {
-        period: '2025',
-        role: 'National Winner',
-        org: 'Smart India Hackathon 2025',
-        description:
-          'Won the national-level Smart India Hackathon by designing and engineering an end-to-end software solution under tight deadlines.',
+        current: false,
       },
       {
         period: 'Jul 2024 – Oct 2024',
@@ -61,11 +57,12 @@ export const portfolioData = {
         org: 'Lunewise Technologies',
         description:
           'Built RESTful APIs with Node.js, Express, and MongoDB, implemented automated API tests, and assisted with Dockerized microservices.',
+        current: false,
       },
     ],
   },
   skills: {
-    eyebrow: '03 / Skills',
+    eyebrow: '03 / SKILLS',
     title: 'Core Stack & Tools',
     columns: [
       {
@@ -87,7 +84,7 @@ export const portfolioData = {
     ],
   },
   projects: {
-    eyebrow: '04 / Projects',
+    eyebrow: '04 / PROJECTS',
     title: 'Selected Work',
     items: [
       {
@@ -147,7 +144,7 @@ export const portfolioData = {
     ],
   },
   contact: {
-    eyebrow: '05 / Contact',
+    eyebrow: '05 / CONTACT',
     title: "Let's build something together.",
     subtitle:
       'Open to full-time MERN Stack roles, freelance projects, and product collaborations.',
